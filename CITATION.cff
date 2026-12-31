@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "idxmap id"
+abstract: "IDXMap.ID — platform intelijen kepemilikan saham Bursa Efek Indonesia"
+type: software
+authors:
+  - family-names: "Putra"
+    given-names: "Dea Saka Kurnia"
+    alias: "DSKPutra"
+repository-code: "https://github.com/DSKPutra/idxmap-id"
+url: "https://github.com/DSKPutra/idxmap-id"
